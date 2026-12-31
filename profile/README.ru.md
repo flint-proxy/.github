@@ -32,6 +32,12 @@ Flint подключает к прокси-серверу: вашему собс
 - **[mihomo](https://github.com/flint-proxy/mihomo/blob/compat/README.ru.md)** на Go стоит по умолчанию. Это релизы апстрима с отпечатками свежих браузеров и исправлениями для новых серверов Xray-core.
 - **[Concord](https://github.com/flint-proxy/concord)** на Rust занимает меньше памяти: 21 МБ против 44 МБ на нашем стенде OpenWrt.
 
+## Для ИИ-агентов
+
+`flintctl mcp` из приложения для компьютера позволяет Claude Code, Codex и другим агентам управлять Flint на компьютере, а через `adb` — и на Android-телефоне. [Как подключить](https://github.com/flint-proxy/flint/blob/main/README.ru.md#командная-строка-и-ии-агенты).
+
+## Репозитории
+
 Схема и список репозиториев — в [английской версии](README.md#how-the-repositories-fit-together).
 
 ## Нашли ошибку?

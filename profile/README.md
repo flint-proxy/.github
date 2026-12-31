@@ -32,6 +32,10 @@ Everything above runs on either core, and both read the same `config.yaml`.
 - **[mihomo](https://github.com/flint-proxy/mihomo)**, in Go: the default. Upstream releases plus current browser fingerprints and fixes for recent Xray-core servers.
 - **[Concord](https://github.com/flint-proxy/concord)**, in Rust: takes less memory, 21 MB against 44 MB in our OpenWrt test.
 
+## For AI agents
+
+`flintctl mcp`, part of the desktop app, lets Claude Code, Codex and other agents run Flint on your computer, and on your Android phone over `adb`. [How to add it](https://github.com/flint-proxy/flint#command-line--ai-agents).
+
 ## How the repositories fit together
 
 ```mermaid
