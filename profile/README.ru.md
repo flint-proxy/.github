@@ -7,9 +7,9 @@
 <p>
   <a href="https://github.com/flint-proxy/flint/releases/latest"><img src="https://img.shields.io/github/v/release/flint-proxy/flint?style=flat-square&color=FF6B00&logo=github&label=desktop" alt="Последний релиз для компьютера"></a>
   <a href="https://github.com/flint-proxy/flint-android/releases/latest"><img src="https://img.shields.io/github/v/release/flint-proxy/flint-android?style=flat-square&color=FF6B00&logo=android&logoColor=white&label=android" alt="Последний релиз для Android"></a>
-  <img src="https://img.shields.io/badge/реклама-нет-162B3D?style=flat-square" alt="Без рекламы">
-  <img src="https://img.shields.io/badge/телеметрия-по_согласию-162B3D?style=flat-square" alt="Телеметрия только по согласию">
-  <img src="https://img.shields.io/badge/приложения-GPL--3.0-2B6CB0?style=flat-square" alt="Приложения под GPL-3.0">
+  <img src="https://img.shields.io/badge/%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-%D0%BD%D0%B5%D1%82-162B3D?style=flat-square" alt="Без рекламы">
+  <img src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F-%D0%BF%D0%BE_%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8E-162B3D?style=flat-square" alt="Телеметрия только по согласию">
+  <img src="https://img.shields.io/badge/%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-GPL--3.0-2B6CB0?style=flat-square" alt="Приложения под GPL-3.0">
 </p>
 
 </div>
