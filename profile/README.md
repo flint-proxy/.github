@@ -22,8 +22,8 @@ Flint connects you to a proxy server of your own or of your provider. It sells n
 | :--- | :--- |
 | **macOS, Windows, Linux** | [Flint](https://github.com/flint-proxy/flint/releases/latest), a native window on each system |
 | **Android 10+** | [Flint for Android](https://github.com/flint-proxy/flint-android/releases/latest) |
-| **Keenetic router** | [XKeen, Flint build](https://github.com/flint-proxy/XKeen/tree/flint#readme) |
-| **OpenWrt router** | [Nikki, Flint build](https://github.com/flint-proxy/OpenWrt-nikki/tree/flint#readme) |
+| **Keenetic router** | [XKeen, Flint build](https://github.com/flint-proxy/XKeen#readme) |
+| **OpenWrt router** | [Nikki, Flint build](https://github.com/flint-proxy/OpenWrt-nikki#readme) |
 
 ## Two cores, one config
 
@@ -61,8 +61,8 @@ flowchart LR
 | [utls](https://github.com/flint-proxy/utls) | TLS fingerprints for mihomo | fork of [MetaCubeX/utls](https://github.com/MetaCubeX/utls) |
 | [libmihomo-android](https://github.com/flint-proxy/libmihomo-android) | mihomo as an Android library, for any GPL-3.0 app | |
 | [libconcord-android](https://github.com/flint-proxy/libconcord-android) | Concord as an Android library, for any GPL-3.0 app | |
-| [XKeen](https://github.com/flint-proxy/XKeen/tree/flint) | XKeen with a choice of core | fork of [jameszeroX/XKeen](https://github.com/jameszeroX/XKeen) |
-| [OpenWrt-nikki](https://github.com/flint-proxy/OpenWrt-nikki/tree/flint) | Nikki with packages of two more cores | fork of [nikkinikki-org/OpenWrt-nikki](https://github.com/nikkinikki-org/OpenWrt-nikki) |
+| [XKeen](https://github.com/flint-proxy/XKeen) | XKeen with a choice of core | fork of [jameszeroX/XKeen](https://github.com/jameszeroX/XKeen) |
+| [OpenWrt-nikki](https://github.com/flint-proxy/OpenWrt-nikki) | Nikki with packages of two more cores | fork of [nikkinikki-org/OpenWrt-nikki](https://github.com/nikkinikki-org/OpenWrt-nikki) |
 
 The forks follow their upstream: what it takes or does better is dropped here.
 

@@ -22,8 +22,8 @@ Flint подключает к прокси-серверу: вашему собс
 | :--- | :--- |
 | **macOS, Windows, Linux** | [Flint](https://github.com/flint-proxy/flint/releases/latest), родное окно в каждой системе |
 | **Android 10+** | [Flint для Android](https://github.com/flint-proxy/flint-android/releases/latest) |
-| **Роутер Keenetic** | [XKeen, сборка Flint](https://github.com/flint-proxy/XKeen/tree/flint#readme) |
-| **Роутер на OpenWrt** | [Nikki, сборка Flint](https://github.com/flint-proxy/OpenWrt-nikki/tree/flint#readme) |
+| **Роутер Keenetic** | [XKeen, сборка Flint](https://github.com/flint-proxy/XKeen#readme) |
+| **Роутер на OpenWrt** | [Nikki, сборка Flint](https://github.com/flint-proxy/OpenWrt-nikki#readme) |
 
 ## Два ядра, один конфиг
 
