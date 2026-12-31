@@ -64,7 +64,7 @@ flowchart LR
 | [XKeen](https://github.com/flint-proxy/XKeen/tree/flint) | XKeen with a choice of core | fork of [jameszeroX/XKeen](https://github.com/jameszeroX/XKeen) |
 | [OpenWrt-nikki](https://github.com/flint-proxy/OpenWrt-nikki/tree/flint) | Nikki with packages of two more cores | fork of [nikkinikki-org/OpenWrt-nikki](https://github.com/nikkinikki-org/OpenWrt-nikki) |
 
-The forks belong to their authors' work: what they fix or do better upstream, we drop here.
+The forks follow their upstream: what it takes or does better is dropped here.
 
 ## Found a problem?
 
